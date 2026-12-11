@@ -1,4 +1,4 @@
-# Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
+ Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
 ### DATE: 
 
 ## AIM:
@@ -59,9 +59,14 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1076" height="592" alt="Screenshot 2026-12-11 200419" src="https://github.com/user-attachments/assets/afe9118d-48b2-416b-9357-151226e93e06" />
+<img width="1077" height="562" alt="Screenshot 2026-12-11 200458" src="https://github.com/user-attachments/assets/7ee67f50-34d4-4f2d-9e5c-83b67845f486" />
+![Uploading Screenshot 2026-12-11 200558.png…]()
 
-### Name: 
-### Register Number:
+
+
+### Name:Kajorishi s
+### Register Number:26003460
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
